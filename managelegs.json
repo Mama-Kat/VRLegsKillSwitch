@@ -1,27 +1,27 @@
 {
     "schema":  3,
-    "updatedAt":  1796414652374,
+    "updatedAt":  1796416208098,
     "uids":  [
-                 "0T0O1fVtHs7xGm2qoGq2sjPZgAf1bwnzkJYwBioyDes=",
-                 "5l1yzH75BtIuM6aJJ6++cc+Kc/oQG6YkD7/NZ6RE9Qk="
+                 "RAYCBThDtez730o5juwbc45pxOBs",
+                 "mFRitEJsdDa69G8LAQOGfRSB24t0"
              ],
     "mods":  {
                  "ManageLegs":  {
                                     "enabled":  true,
                                     "key":  "0NO165aJIvSoiuIzfCLehdbO0LBj7PQCaYF/8F3kCoc=",
-                                    "minVersion":  "1.3.0",
+                                    "minVersion":  "1.3.1",
                                     "message":  ""
                                 },
                  "VRLegsVersionSpoof":  {
                                             "enabled":  true,
                                             "key":  "0NO165aJIvSoiuIzfCLehdbO0LBj7PQCaYF/8F3kCoc=",
-                                            "minVersion":  "1.3.0",
+                                            "minVersion":  "1.3.1",
                                             "message":  ""
                                         },
                  "VRLegsServerList":  {
                                           "enabled":  true,
                                           "key":  "0NO165aJIvSoiuIzfCLehdbO0LBj7PQCaYF/8F3kCoc=",
-                                          "minVersion":  "1.3.0",
+                                          "minVersion":  "1.3.1",
                                           "message":  ""
                                       }
              }
