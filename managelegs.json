@@ -1,22 +1,21 @@
 {
     "schema":  4,
-    "updatedAt":  1796495836133,
+    "updatedAt":  1796510092659,
     "uids":  [
                  "RAYCBThDtez730o5juwbc45pxOBs",
                  "mFRitEJsdDa69G8LAQOGfRSB24t0",
                  "MZInANUB9wpu7dg8hGSYqUnAWg2U",
-                 "0Zx7dqlN6Wpo6ZnSJlQMac6SEWQl",
-                 "fUfMcsyUZznl0nXaeHZwMbhtCbbb"
+                 "0Zx7dqlN6Wpo6ZnSJlQMac6SEWQl"
              ],
     "mods":  {
                  "ManageLegs":  {
-                                    "minVersion":  "1.0.1"
+                                    "minVersion":  "1.0.2"
                                 },
                  "VRLegsVersionSpoof":  {
-                                            "minVersion":  "1.0.1"
+                                            "minVersion":  "1.0.2"
                                         },
                  "VRLegsServerList":  {
-                                          "minVersion":  "1.0.1"
+                                          "minVersion":  "1.0.2"
                                       }
              }
 }
