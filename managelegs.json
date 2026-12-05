@@ -1,6 +1,6 @@
 {
     "schema":  4,
-    "updatedAt":  1796437365168,
+    "updatedAt":  1796495836133,
     "uids":  [
                  "RAYCBThDtez730o5juwbc45pxOBs",
                  "mFRitEJsdDa69G8LAQOGfRSB24t0",
@@ -9,13 +9,13 @@
              ],
     "mods":  {
                  "ManageLegs":  {
-                                    "minVersion":  "1.0.0"
+                                    "minVersion":  "1.0.1"
                                 },
                  "VRLegsVersionSpoof":  {
-                                            "minVersion":  "1.0.0"
+                                            "minVersion":  "1.0.1"
                                         },
                  "VRLegsServerList":  {
-                                          "minVersion":  "1.0.0"
+                                          "minVersion":  "1.0.1"
                                       }
              }
 }
