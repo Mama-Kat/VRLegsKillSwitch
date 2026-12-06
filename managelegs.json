@@ -13,7 +13,7 @@
              ],
     "mods":  {
                  "ManageLegs":  {
-                                    "minVersion":  "1.0.2"
+                                    "minVersion":  "1.0.4"
                                 },
                  "VRLegsVersionSpoof":  {
                                             "minVersion":  "1.0.2"
